@@ -1,1 +1,2 @@
 Initial content
+Independent changes in feature B
